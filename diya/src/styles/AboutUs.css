@@ -1,0 +1,72 @@
+/* src/styles/AboutUs.css */
+.about-us-container {
+    padding: 20px;
+    background-color: #f4f4f4; /* Light background color */
+  }
+  
+  .about-us-header {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .about-us-header h1 {
+    font-size: 32px;
+    color: #333;
+  }
+  
+  .about-us-header p {
+    font-size: 18px;
+    color: #666;
+  }
+  
+  .team-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .team-member {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  .team-image {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-right: 1px solid #ddd;
+  }
+  
+  .team-info {
+    padding: 20px;
+    flex: 1;
+  }
+  
+  .team-info h2 {
+    font-size: 24px;
+    color: #333;
+    margin: 0;
+  }
+  
+  .team-info p {
+    font-size: 16px;
+    color: #666;
+    margin: 10px 0;
+  }
+  
+  .about-us-footer {
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+    color: #777;
+    border-top: 1px solid #ddd;
+    margin-top: 20px;
+  }

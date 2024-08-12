@@ -1,0 +1,91 @@
+.navbar {
+    background-color: #344f46; 
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-content {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 200px; 
+}
+
+.site-title {
+    color: #f9f9e4;
+    font-size: 3rem;
+    font-weight: bold;
+    margin-left: -15rem; 
+}
+
+.navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 1rem; 
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    margin: 0; 
+    padding-left: 0; 
+}
+
+.nav-links a {
+    color: #f9f9e4; 
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #94a49c; 
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem; 
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+    background-color: #f9f9e4; 
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.search-input {
+    border: none;
+    outline: none;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: #f9f9e4; 
+    color: #344f46; 
+}
+
+.search-icon {
+    color: #344f46; 
+    margin-left: 5px;
+    font-size: 1.2rem;
+}
+
+.sign-in-button {
+    background-color: #94ac94; 
+    color: #344f46; 
+    border: none;
+    border-radius: 5px;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.sign-in-button:hover {
+    background-color: #344f46; 
+    color: #f9f9e4; 
+}

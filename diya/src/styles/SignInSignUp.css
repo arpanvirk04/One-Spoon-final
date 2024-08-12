@@ -1,0 +1,93 @@
+.signin-signup-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: #f9f9e4; 
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.signin-signup-container h1 {
+    color: #344f46; 
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.form-field {
+    margin-bottom: 1rem;
+}
+
+.form-field label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #344f46;
+    font-weight: bold;
+}
+
+.form-field input {
+    width: calc(100% - 2px); 
+    padding: 0.5rem;
+    border: 1px solid #94a49c; 
+    border-radius: 5px;
+    outline: none;
+    background-color: #fff;
+}
+
+.form-field input:focus {
+    border-color: #344f46; 
+}
+
+.error {
+    color: red;
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+}
+
+.password-container input {
+    flex: 1;
+    width: 100%; 
+    padding: 0.5rem;
+    border: 1px solid #94a49c; 
+    border-radius: 5px;
+    outline: none;
+    background-color: #fff;
+}
+
+.password-container {
+    display: flex;
+    align-items: center;
+    width: 100%; 
+}
+
+
+
+
+button[type="submit"] {
+    display: block;
+    width: 100%;
+    padding: 0.75rem;
+    background-color: #344f46;
+    color: #f9f9e4;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 1rem;
+}
+
+button[type="submit"]:hover {
+    background-color: #94ac94;
+}
+
+.toggle-container {
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.toggle-button {
+    background: none;
+    border: none;
+    color: #344f46;
+    cursor: pointer;
+    font-weight: bold;
+}

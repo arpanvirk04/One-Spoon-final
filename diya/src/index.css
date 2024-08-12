@@ -1,0 +1,6 @@
+index.css    * {
+  box-sizing: border-box;
+}
+/* src/index.css or src/App.css */
+@import "~slick-carousel/slick/slick.css";
+@import "~slick-carousel/slick/slick-theme.css";
