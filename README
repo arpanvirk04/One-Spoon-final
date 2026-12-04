@@ -1,0 +1,20 @@
+
+# One Spoon
+
+A JavaScript web development project deployed using Vercel.
+
+## Technologies
+- JavaScript
+- Git and GitHub
+- Vercel for deployment
+
+## Live Demo
+https://one-spoon-final.vercel.app
+
+## Project Structure
+- `diya/` — application files
+- `package.json` — project dependencies and scripts
+
+## Author
+Arpandeep Kaur
+Software Engineering Student | McMaster University
